@@ -43,7 +43,7 @@
     "prepublish": "pnpm run clean && pnpm run build"
   },
   "dependencies": {
-    "magic-string": "^1.5.2"
+    "magic-string": "^1.5.3"
   },
   "devDependencies": {
     "@mr-hope/tsconfig": "0.0.4",
@@ -56,7 +56,7 @@
     "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "rimraf": "6.1.6",
-    "tsdown": "0.23.12",
+    "tsdown": "0.23.13",
     "typescript": "7.1.2"
   },
   "peerDependencies": {
@@ -65,7 +65,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.1",
+      "version": "12.31.0",
       "onFail": "download"
     },
     "runtime": {
